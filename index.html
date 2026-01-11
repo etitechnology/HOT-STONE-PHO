@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Hot Stone Pho | Fountain Valley</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f4c025",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#121212",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .glass-header {
+            background: rgba(18, 18, 18, 0.8);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white font-display">
+<!-- Top Navigation -->
+<nav class="fixed top-0 left-0 right-0 z-50 glass-header border-b border-white/5">
+<div class="flex items-center justify-between p-4 md:px-8 md:py-5 max-w-md md:max-w-6xl lg:max-w-7xl mx-auto">
+<div class="text-primary flex size-10 md:size-12 shrink-0 items-center justify-center md:hidden">
+<span class="material-symbols-outlined text-[28px]">menu</span>
+</div>
+<div class="flex flex-col md:flex-row items-center md:gap-12">
+<div class="flex flex-col items-center md:items-start">
+<h2 class="text-white text-lg md:text-2xl font-extrabold leading-tight tracking-wider uppercase">Hot Stone Pho</h2>
+<p class="text-[10px] md:text-xs text-primary tracking-[0.2em] font-medium uppercase">Fountain Valley</p>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a href="#menu" class="text-white hover:text-primary text-sm font-medium uppercase tracking-wide transition-colors">Menu</a>
+<a href="#specials" class="text-white hover:text-primary text-sm font-medium uppercase tracking-wide transition-colors">Specials</a>
+<a href="#about" class="text-white hover:text-primary text-sm font-medium uppercase tracking-wide transition-colors">About</a>
+<a href="#location" class="text-white hover:text-primary text-sm font-medium uppercase tracking-wide transition-colors">Location</a>
+</div>
+</div>
+<div class="flex items-center justify-end gap-3">
+<button class="hidden md:block bg-transparent border border-primary text-primary px-5 py-2.5 rounded-lg text-sm font-bold tracking-tight uppercase hover:bg-primary hover:text-background-dark transition-all">
+                    Order Online
+                </button>
+<button class="bg-primary text-background-dark px-3 py-1.5 md:px-5 md:py-2.5 rounded-lg text-xs md:text-sm font-bold tracking-tight uppercase hover:opacity-90 transition-opacity">
+                    Book Table
+                </button>
+</div>
+</div>
+</nav>
+<main class="pt-16 md:pt-20 max-w-md md:max-w-6xl lg:max-w-7xl mx-auto overflow-x-hidden">
+<!-- Hero Section -->
+<section class="relative @container px-4 md:px-8 py-4 md:py-8">
+<div class="relative flex min-h-[520px] md:min-h-[600px] lg:min-h-[700px] flex-col gap-6 md:gap-8 bg-cover bg-center bg-no-repeat rounded-xl md:rounded-2xl items-center justify-end p-8 md:p-12 lg:p-16 text-center" data-alt="Sizzling stone bowl pho with rising steam" style='background-image: linear-gradient(to top, rgba(18, 18, 18, 0.9) 0%, rgba(18, 18, 18, 0.2) 60%, rgba(18, 18, 18, 0) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuD2GngnkSKsXBaZnRWRTzqzDKnKXSCgllyXEJlZtRqk_l6FDbNyAviJq1TPnppU9ojwOUWlYHW0Jp_5oQXw52t05BWPPH20UYcothWjrR9ounvlsXCXQ33aHk8WW7ULm2sOtk_64zi1y3EJSE2B9Kf5iPvFbeDVz6Ei3MaNH_1d--QNe29S2KNFxtqxzf7vNf9oA9x20HyGY62v2nO-Jp6ci_HEbTR3qdZEOlp3oHnUMEFmk4_TXYxoEU_qQE4owB_Gb_oCJGCvre8");'>
+<div class="flex flex-col gap-3 md:gap-5">
+<h1 class="text-white text-4xl md:text-6xl lg:text-7xl font-light leading-tight tracking-tight">
+                        The Art of <span class="font-black text-primary italic">Sizzle</span>
+</h1>
+<p class="text-slate-300 text-sm md:text-lg lg:text-xl font-light leading-relaxed max-w-[280px] md:max-w-[500px] lg:max-w-[600px] mx-auto">
+                        Experience our signature 24-hour broth served in heat-retaining volcanic stone bowls.
+                    </p>
+</div>
+<div class="flex gap-3 md:gap-4 w-full max-w-md mx-auto">
+<button class="flex-1 bg-primary text-background-dark h-12 md:h-14 rounded-lg text-sm md:text-base font-bold tracking-widest uppercase transition-all hover:scale-105 active:scale-95">
+                        View Menu
+                    </button>
+<button class="flex-1 border border-white/20 bg-white/5 text-white h-12 md:h-14 rounded-lg text-sm md:text-base font-bold tracking-widest uppercase backdrop-blur-sm transition-all hover:bg-white/10 active:scale-95">
+                        Our Story
+                    </button>
+</div>
+</div>
+</section>
+<!-- Chef Specials Header -->
+<div class="flex items-center justify-between px-6 md:px-8 pt-10 md:pt-16 pb-4 md:pb-6">
+<div>
+<h2 class="text-white text-2xl md:text-4xl font-bold tracking-tight">Chef Specials</h2>
+<div class="h-1 w-12 md:w-16 bg-primary mt-1 md:mt-2 rounded-full"></div>
+</div>
+<p class="text-primary text-xs md:text-sm font-bold uppercase tracking-widest hover:underline cursor-pointer">See All</p>
+</div>
+<!-- Carousel -->
+<div class="md:hidden flex overflow-x-auto snap-x snap-mandatory [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+<div class="flex items-stretch px-6 gap-5 pb-8">
+<!-- Card 1 -->
+<div class="snap-center flex h-full flex-col gap-4 rounded-xl min-w-[280px] bg-white/5 p-3 border border-white/5">
+<div class="w-full bg-center bg-no-repeat aspect-[4/5] bg-cover rounded-lg" data-alt="Premium ribeye pho in stone bowl" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD9SAI0lCHb9ENhL_jKY_tYJBEjody_lAM-7sVEeKHUERSraqXhO2moDVEeyGGStoo1kmw_T-mrqReG3SmFRXIOBcBPuhvsPY0bWMVMSENJljubw8Wu8vWtclpSgCpyHHiIa2fyPWjhyASyK9lVXEMrAZOVFzV05M50hMfjm0Jy5fht3fCk2Q-BcQJIcFDVEJW779o6yuo4AGl-VdB2QlgZTw0X6gw9yUyyfoleIJdpzt-OiCEmanh6DfAuEyVaM5bDlv3eOrJhNU4");'>
+</div>
+<div class="px-2 pb-2">
+<div class="flex justify-between items-start">
+<p class="text-white text-lg font-bold">Ribeye Pho</p>
+<span class="text-primary font-bold">$22</span>
+</div>
+<p class="text-slate-400 text-xs font-light mt-1 leading-normal italic">Paper-thin premium ribeye, scallion curls, fresh herbs.</p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="snap-center flex h-full flex-col gap-4 rounded-xl min-w-[280px] bg-white/5 p-3 border border-white/5">
+<div class="w-full bg-center bg-no-repeat aspect-[4/5] bg-cover rounded-lg" data-alt="Braised oxtail pho in steam" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCFBwNklZdfQhU5d0T6uTdSyK6eM9PUoHmMteNeEcldLVQC6yT8xZcRCZfCyYiWsxjopB3TSZMGYIbOQbOhrKjGwu3pci1XJEuLh5GRNmcnd6b8vctl5lB2Wk6G7cB4hNJW5K-DlI63w1o6BC1L6gVm8N2svbe2-4Vm61gKtOkVCwBgzMKTt8CI41o5F_8qNo3oSJRpTK0Ci1eXviTfFv8QUS7GuVQ_-1qKEigZUpbmU9nmJSCta2axOsC7H3FMfCDkbs91rTEtgUg");'>
+</div>
+<div class="px-2 pb-2">
+<div class="flex justify-between items-start">
+<p class="text-white text-lg font-bold">Oxtail Pho</p>
+<span class="text-primary font-bold">$26</span>
+</div>
+<p class="text-slate-400 text-xs font-light mt-1 leading-normal italic">Slow-braised tender oxtail, marrow essence, bone-in.</p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="snap-center flex h-full flex-col gap-4 rounded-xl min-w-[280px] bg-white/5 p-3 border border-white/5">
+<div class="w-full bg-center bg-no-repeat aspect-[4/5] bg-cover rounded-lg" data-alt="Short rib pho with giant bone" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD2z8Ly8bl3w3pYA2cC9kqILu4RPSce7VhhbGUI1IivDI1rjkLc7jXxtX8iI9y7t9n40cfHiVlqUBhPKaByMyd05IzS5IkzPjGV8v2hewwoAgZDxgeiOXvunRgQ5lMCHdvxEUVf8xRelQprwqlM6mNsTWfdQfCaryDoqzXBnyjYcO5sgpqYXtjrWqjwvBCUN9uHlXhe35OmJ8_TqnXVZuaK0VSPYtQWBWDuRmJEYUZm70WU5bapdUnrzLtvlzmljrvcQZAmxJ-64no");'>
+</div>
+<div class="px-2 pb-2">
+<div class="flex justify-between items-start">
+<p class="text-white text-lg font-bold">Short Rib Pho</p>
+<span class="text-primary font-bold">$24</span>
+</div>
+<p class="text-slate-400 text-xs font-light mt-1 leading-normal italic">Fall-off-the-bone English cut rib, ginger infused broth.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Desktop Grid -->
+<div class="hidden md:grid grid-cols-2 lg:grid-cols-3 gap-5 lg:gap-6 px-6 md:px-8 pb-8">
+<!-- Card 1 -->
+<div class="flex h-full flex-col gap-4 rounded-xl bg-white/5 p-3 border border-white/5 hover:border-primary/30 transition-all">
+<div class="w-full bg-center bg-no-repeat aspect-[4/5] bg-cover rounded-lg" data-alt="Premium ribeye pho in stone bowl" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD9SAI0lCHb9ENhL_jKY_tYJBEjody_lAM-7sVEeKHUERSraqXhO2moDVEeyGGStoo1kmw_T-mrqReG3SmFRXIOBcBPuhvsPY0bWMVMSENJljubw8Wu8vWtclpSgCpyHHiIa2fyPWjhyASyK9lVXEMrAZOVFzV05M50hMfjm0Jy5fht3fCk2Q-BcQJIcFDVEJW779o6yuo4AGl-VdB2QlgZTw0X6gw9yUyyfoleIJdpzt-OiCEmanh6DfAuEyVaM5bDlv3eOrJhNU4");'>
+</div>
+<div class="px-2 pb-2">
+<div class="flex justify-between items-start">
+<p class="text-white text-lg font-bold">Ribeye Pho</p>
+<span class="text-primary font-bold">$22</span>
+</div>
+<p class="text-slate-400 text-xs font-light mt-1 leading-normal italic">Paper-thin premium ribeye, scallion curls, fresh herbs.</p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="flex h-full flex-col gap-4 rounded-xl bg-white/5 p-3 border border-white/5 hover:border-primary/30 transition-all">
+<div class="w-full bg-center bg-no-repeat aspect-[4/5] bg-cover rounded-lg" data-alt="Braised oxtail pho in steam" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCFBwNklZdfQhU5d0T6uTdSyK6eM9PUoHmMteNeEcldLVQC6yT8xZcRCZfCyYiWsxjopB3TSZMGYIbOQbOhrKjGwu3pci1XJEuLh5GRNmcnd6b8vctl5lB2Wk6G7cB4hNJW5K-DlI63w1o6BC1L6gVm8N2svbe2-4Vm61gKtOkVCwBgzMKTt8CI41o5F_8qNo3oSJRpTK0Ci1eXviTfFv8QUS7GuVQ_-1qKEigZUpbmU9nmJSCta2axOsC7H3FMfCDkbs91rTEtgUg");'>
+</div>
+<div class="px-2 pb-2">
+<div class="flex justify-between items-start">
+<p class="text-white text-lg font-bold">Oxtail Pho</p>
+<span class="text-primary font-bold">$26</span>
+</div>
+<p class="text-slate-400 text-xs font-light mt-1 leading-normal italic">Slow-braised tender oxtail, marrow essence, bone-in.</p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="flex h-full flex-col gap-4 rounded-xl bg-white/5 p-3 border border-white/5 hover:border-primary/30 transition-all">
+<div class="w-full bg-center bg-no-repeat aspect-[4/5] bg-cover rounded-lg" data-alt="Short rib pho with giant bone" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD2z8Ly8bl3w3pYA2cC9kqILu4RPSce7VhhbGUI1IivDI1rjkLc7jXxtX8iI9y7t9n40cfHiVlqUBhPKaByMyd05IzS5IkzPjGV8v2hewwoAgZDxgeiOXvunRgQ5lMCHdvxEUVf8xRelQprwqlM6mNsTWfdQfCaryDoqzXBnyjYcO5sgpqYXtjrWqjwvBCUN9uHlXhe35OmJ8_TqnXVZuaK0VSPYtQWBWDuRmJEYUZm70WU5bapdUnrzLtvlzmljrvcQZAmxJ-64no");'>
+</div>
+<div class="px-2 pb-2">
+<div class="flex justify-between items-start">
+<p class="text-white text-lg font-bold">Short Rib Pho</p>
+<span class="text-primary font-bold">$24</span>
+</div>
+<p class="text-slate-400 text-xs font-light mt-1 leading-normal italic">Fall-off-the-bone English cut rib, ginger infused broth.</p>
+</div>
+</div>
+</div>
+<!-- Beyond the Bowl Section -->
+<div class="px-6 md:px-8 pt-6 md:pt-12">
+<div class="flex flex-col gap-1 md:gap-2">
+<h2 class="text-white text-2xl md:text-4xl font-bold tracking-tight">Beyond the Bowl</h2>
+<p class="text-slate-500 text-xs md:text-sm uppercase tracking-[0.2em]">Fusion Specialties</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6 mt-6 md:mt-8 pb-12 md:pb-16">
+<!-- Cajun Platter -->
+<div class="relative group overflow-hidden rounded-xl aspect-[16/9]">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="Cajun seafood platter with shrimp and corn" style='background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.7)), url("https://lh3.googleusercontent.com/aida-public/AB6AXuByJ2204QYGIOc7_X3qpMJjWVPqz4CEA4gS-wW1RQiWsR-6PDWa4xG67Eszd28Utx4VZKTtWVCA0zM2g322wMQSJgO4J4HWfBDMHGnz-Jkq6pHExznD87O72sUw20UkomDFV6sboai3Ks3j0_syalxSV8brE1satMbIVEMzje-HqaZGdR4ifFi_yEKzSjJh7S1Zqw-ej_OvijvqK7s0ya-ABWdUgANHzKwbJBm3D3pkHFbhnDtXqothKYKYWibMCA72t0jeiU_KcEQ");'>
+</div>
+<div class="absolute bottom-0 left-0 p-6">
+<h3 class="text-white text-xl font-bold uppercase tracking-wide">Cajun Seafood</h3>
+<p class="text-primary text-xs font-medium">Market Price • Vietnamese Twist</p>
+</div>
+<div class="absolute top-4 right-4 bg-primary rounded-full p-2">
+<span class="material-symbols-outlined text-background-dark text-lg font-bold">arrow_forward</span>
+</div>
+</div>
+<!-- Bao Buns -->
+<div class="relative group overflow-hidden rounded-xl aspect-[16/9]">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="Soft shell crab bao buns with spicy mayo" style='background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.7)), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDISNJfUA_cKBiBp3g9CgoREtVfXUuPwLGweydNCNqMhE-mOS1jQT6_DNNhAVzX08izOVdsdEoAMrOPU72dIstYB1vmw6H-GXo8hB7Y28Q8KEWHVEPDQHlrHC1aDk7JCow2exq4w6pGDbUG81teI0bGZcnjabWUzRgiuFNGk8nWdfwZ7iO8acToafmMeKb-T_Iwm9eq23l778A-H_upgFxEgoIxBjHwr_y_kTSX5iCzAum2opsN1XAbFifgBRWf2FNwyblWcVC9GoY");'>
+</div>
+<div class="absolute bottom-0 left-0 p-6">
+<h3 class="text-white text-xl font-bold uppercase tracking-wide">Soft Shell Crab Bao</h3>
+<p class="text-primary text-xs font-medium">$16 • Signature Appetizer</p>
+</div>
+<div class="absolute top-4 right-4 bg-primary rounded-full p-2">
+<span class="material-symbols-outlined text-background-dark text-lg font-bold">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Location Section -->
+<section class="bg-white/5 border-t border-white/5 p-8 md:p-12 mb-20 md:mb-8 text-center">
+<span class="material-symbols-outlined text-primary text-4xl mb-4">location_on</span>
+<h3 class="text-white text-lg font-bold mb-2 uppercase tracking-widest">Visit Us</h3>
+<p class="text-slate-400 text-sm font-light mb-6">
+                18100 Brookhurst St, Suite A<br/>
+                Fountain Valley, CA 92708
+            </p>
+<div class="flex flex-col gap-3">
+<div class="flex justify-between items-center border-b border-white/10 pb-2">
+<span class="text-xs text-slate-500 uppercase">Mon - Thu</span>
+<span class="text-sm text-white">11:00 AM - 10:00 PM</span>
+</div>
+<div class="flex justify-between items-center border-b border-white/10 pb-2">
+<span class="text-xs text-slate-500 uppercase">Fri - Sun</span>
+<span class="text-sm text-white">11:00 AM - 11:30 PM</span>
+</div>
+</div>
+<div class="mt-8 rounded-lg overflow-hidden h-32 w-full opacity-60 grayscale" data-location="Fountain Valley" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBeUFkWqxyo0Uz3gmWZvmjvZzTGtpRLIRDmy58LTjhD7rumDMjPfpeRwEwCAp9Shqrc_JJSlGj_5frLFCQXBz9_y082kYJLidirQLS4tHMP6dxcuV9A5d4eVkVFwhHmETCgT4thb4dwPzZ1HOmC65B9M1ijMdgh-awamKktErwIm1gH3-4SemUZcjlkrATSiYH-NWQrXxvBrXJdr9VpVBVmLkwptiVSLzF3R9HFelLOwpqsRIRYttWrHIxwnLH7K0NuJDUQfCwkTUg"); background-size: cover;'>
+</div>
+</section>
+</main>
+<!-- Floating Action Button -->
+<button class="fixed bottom-6 right-6 z-50 flex items-center gap-2 bg-primary text-background-dark px-5 py-3 rounded-full shadow-2xl shadow-primary/30 transition-transform active:scale-90">
+<span class="material-symbols-outlined font-bold">shopping_bag</span>
+<span class="text-sm font-black uppercase tracking-widest">Order Now</span>
+</button>
+<!-- Bottom Navigation Bar (iOS Style) -->
+<div class="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-background-dark/95 border-t border-white/5 pb-6 pt-2 backdrop-blur-md">
+<div class="flex justify-around items-center max-w-md mx-auto">
+<div class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] uppercase font-bold">Home</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-slate-500">
+<span class="material-symbols-outlined">restaurant_menu</span>
+<span class="text-[10px] uppercase font-bold">Menu</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-slate-500">
+<span class="material-symbols-outlined">calendar_today</span>
+<span class="text-[10px] uppercase font-bold">Reserve</span>
+</div>
+<div class="flex flex-col items-center gap-1 text-slate-500">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="text-[10px] uppercase font-bold">Profile</span>
+</div>
+</div>
+</div>
+<!-- Desktop Footer -->
+<footer class="hidden md:block bg-white/5 border-t border-white/5 mt-16">
+<div class="max-w-6xl lg:max-w-7xl mx-auto px-8 py-12">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<!-- Brand Column -->
+<div class="col-span-1">
+<h3 class="text-white text-xl font-extrabold uppercase tracking-wider mb-2">Hot Stone Pho</h3>
+<p class="text-primary text-xs uppercase tracking-[0.2em] mb-4">Fountain Valley</p>
+<p class="text-slate-400 text-sm leading-relaxed">Experience authentic Vietnamese cuisine with a modern twist.</p>
+</div>
+<!-- Quick Links -->
+<div class="col-span-1">
+<h4 class="text-white text-sm font-bold uppercase tracking-wide mb-4">Quick Links</h4>
+<ul class="space-y-2">
+<li><a href="#menu" class="text-slate-400 hover:text-primary text-sm transition-colors">Menu</a></li>
+<li><a href="#specials" class="text-slate-400 hover:text-primary text-sm transition-colors">Chef Specials</a></li>
+<li><a href="#about" class="text-slate-400 hover:text-primary text-sm transition-colors">About Us</a></li>
+<li><a href="#catering" class="text-slate-400 hover:text-primary text-sm transition-colors">Catering</a></li>
+</ul>
+</div>
+<!-- Hours -->
+<div class="col-span-1">
+<h4 class="text-white text-sm font-bold uppercase tracking-wide mb-4">Hours</h4>
+<ul class="space-y-2 text-sm">
+<li class="flex justify-between">
+<span class="text-slate-500">Mon - Thu</span>
+<span class="text-white">11:00 AM - 10:00 PM</span>
+</li>
+<li class="flex justify-between">
+<span class="text-slate-500">Fri - Sun</span>
+<span class="text-white">11:00 AM - 11:30 PM</span>
+</li>
+</ul>
+</div>
+<!-- Contact -->
+<div class="col-span-1">
+<h4 class="text-white text-sm font-bold uppercase tracking-wide mb-4">Contact</h4>
+<address class="not-italic text-slate-400 text-sm space-y-2">
+<p>18100 Brookhurst St, Suite A<br/>Fountain Valley, CA 92708</p>
+<p class="hover:text-primary transition-colors cursor-pointer">(714) 555-0123</p>
+<p class="hover:text-primary transition-colors cursor-pointer">info@hotstonepho.com</p>
+</address>
+</div>
+</div>
+<div class="border-t border-white/10 mt-8 pt-6 text-center">
+<p class="text-slate-500 text-xs">&copy; 2026 Hot Stone Pho. All rights reserved.</p>
+</div>
+</div>
+</footer>
+</body></html>
